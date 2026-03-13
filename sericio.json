@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "SOL1",
+    "cliente_id": "C1",
+    "tecnico_id": "T2",
+    "servicio_id": "S1",
+    "estado": "En proceso",
+    "fechaSolicitud": "2026-02-01T10:00:00Z",
+    "historial": [
+      { "fecha": "2026-02-01T10:00:00Z", "estado": "Pendiente", "comentario": "Solicitud creada" },
+      { "fecha": "2026-02-02T09:00:00Z", "estado": "Asignado", "comentario": "Asignado a técnico" },
+      { "fecha": "2026-02-03T14:30:00Z", "estado": "En proceso", "comentario": "Trabajo iniciado" }
+    ]
+  },
+  {
+    "_id": "SOL2",
+    "cliente_id": "C2",
+    "tecnico_id": "T1",
+    "servicio_id": "S2",
+    "estado": "Pendiente",
+    "fechaSolicitud": "2026-02-02T11:00:00Z",
+    "historial": [
+      { "fecha": "2026-02-02T11:00:00Z", "estado": "Pendiente", "comentario": "Esperando asignación" }
+    ]
+  }
+]
